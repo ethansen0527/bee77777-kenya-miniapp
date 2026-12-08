@@ -179,6 +179,22 @@
     padding:11px 18px;border-radius:999px;opacity:0;transition:all .25s ease;z-index:50;pointer-events:none;max-width:92vw;text-align:center
   }
   .toast.show{transform:translate(-50%,0);opacity:1}
+
+    /* --- New-user journey (static view; live progress lives in the bot) --- */
+    .journey{margin-top:18px;background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+    .journey h2{margin:0 0 4px;font-size:19px}
+    .journey .j-sub{color:var(--hint);font-size:13px;line-height:1.5;margin:0 0 12px}
+    .journey h3{margin:16px 0 6px;font-size:16px}
+    .journey ul{margin:6px 0;padding:0;list-style:none}
+    .journey li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.5}
+    .journey li:last-child{border-bottom:0}
+    .journey .pts{font-weight:800;color:var(--accent);white-space:nowrap}
+    .journey .j-note{font-size:12px;color:var(--hint);line-height:1.55;margin:10px 0 0}
+    .journey .j-foot{font-size:12px;color:var(--hint);line-height:1.55;margin:14px 0 0;padding-top:10px;border-top:1px solid var(--line)}
+    .journey .j-cta{margin:12px 0 4px}
+    .journey a{color:var(--accent)}
+    .game-try{margin-top:12px}
+    .game-try .btn{padding:11px 14px;font-size:14px}
 </style>
 </head>
 <body>
@@ -194,10 +210,10 @@
     <p class="lead" id="greeting">Follow the Bot to get the day's activities and play in one tap.</p>
     <div class="hero-meta">
       <span class="chip">⚡ Games under a minute per round</span>
-      <span class="chip">🕗 Daily activities · 20:00 (Nairobi, proposed)</span>
+      <span class="chip">🕗 Daily activities · 20:00 (Nairobi)</span>
       <span class="chip">💱 Currency: KES</span>
     </div>
-    <div class="hero-note">Values <b>proposed, pending confirmation</b>: the Bot <b>@Bee77777KenyaBot</b>, the code <b>kenya_ads</b> and the daily push at <b>20:00 (Nairobi time)</b> are defined in the design, but the Bot still has to be created in BotFather. Kenya has <b>no channel yet</b> (Telegram or WhatsApp) and <b>no confirmed top games</b> — so this page names no games and shows no game images.</div>
+    <div class="hero-note">The Bot <b>@Bee77777KenyaBot</b> and the official channel <b>@Bee77777Kenya</b> are live; the code is <b>kenya_ads</b> and the daily push is at <b>20:00 (Nairobi time)</b>. Top games confirmed by KOKO — in-game screenshots pending.</div>
   </header>
 
   <!-- ATTRIBUTION -->
@@ -227,57 +243,101 @@
       <button class="btn btn-secondary" id="followBotBtn" type="button">📢 Follow the Bot</button>
       <button class="btn btn-ghost" id="channelBtn" type="button">📣 Join the channel</button>
     </div>
-    <p class="cta-hint">Following the Bot puts you on its list: that is how you get the day's activities at 20:00 (Nairobi time, proposed), even on days you don't play. The Kenya channel is not created yet — the button will link to it once it exists.</p>
+    <p class="cta-hint">Following the Bot puts you on its list: that is how you get the day's activities at 20:00 (Nairobi time), even on days you don't play. The official channel @Bee77777Kenya publishes the day's activities too.</p>
   </div>
 
   <!-- GAMES -->
   <section aria-labelledby="gamesTitle">
     <div class="sec-head">
       <h2 id="gamesTitle">Top games in Kenya</h2>
-      <span>To be confirmed</span>
+      <span>Confirmed by KOKO</span>
     </div>
 
     <article class="game">
       <div class="game-placeholder">
         <div class="big">🎰</div>
-        <strong>Top game 1</strong>
-        <small>To be confirmed — KOKO will confirm Kenya's top 3 games by betting heat.</small>
+        <strong>JetX</strong>
+        <small>Confirmed top game in Kenya — in-game screenshot pending.</small>
       </div>
       <div class="game-body">
-        <h3>Top game 1</h3>
-        <p>No game name, provider or details yet — nothing here is invented.</p>
-        <div class="pending-note">ℹ️ Kenya's top games are still <b>pending confirmation</b> by the operations lead (KOKO). No game name, provider, paytable or screenshot is published until confirmed and captured inside Bee77777.</div>
+        <h3>JetX</h3>
+        <p>One of Kenya's most-played games, confirmed by KOKO. Real in-game screenshot pending capture inside Bee77777.</p>
       </div>
     </article>
 
     <article class="game">
       <div class="game-placeholder">
         <div class="big">🎲</div>
-        <strong>Top game 2</strong>
-        <small>To be confirmed — KOKO will confirm Kenya's top 3 games by betting heat.</small>
+        <strong>Fortune Garuda 1000</strong>
+        <small>Confirmed top game in Kenya — in-game screenshot pending.</small>
       </div>
       <div class="game-body">
-        <h3>Top game 2</h3>
-        <p>No game name, provider or details yet — nothing here is invented.</p>
-        <div class="pending-note">ℹ️ Kenya's top games are still <b>pending confirmation</b> by the operations lead (KOKO). No game name, provider, paytable or screenshot is published until confirmed and captured inside Bee77777.</div>
+        <h3>Fortune Garuda 1000</h3>
+        <p>One of Kenya's most-played games, confirmed by KOKO. Real in-game screenshot pending capture inside Bee77777.</p>
       </div>
     </article>
 
     <article class="game">
       <div class="game-placeholder">
         <div class="big">🃏</div>
-        <strong>Top game 3</strong>
-        <small>To be confirmed — KOKO will confirm Kenya's top 3 games by betting heat.</small>
+        <strong>4 Pots of Egypt</strong>
+        <small>Confirmed top game in Kenya — in-game screenshot pending.</small>
       </div>
       <div class="game-body">
-        <h3>Top game 3</h3>
-        <p>No game name, provider or details yet — nothing here is invented.</p>
-        <div class="pending-note">ℹ️ Kenya's top games are still <b>pending confirmation</b> by the operations lead (KOKO). No game name, provider, paytable or screenshot is published until confirmed and captured inside Bee77777.</div>
+        <h3>4 Pots of Egypt</h3>
+        <p>One of Kenya's most-played games, confirmed by KOKO. Real in-game screenshot pending capture inside Bee77777.</p>
       </div>
     </article>
-    <p style="font-size:12px;color:var(--hint);margin:2px 2px 0;line-height:1.5">No game images on this page: Kenya has no verified in-game screenshots yet, and no AI image is used to stand in for a real screenshot. Real screenshots are added only after the top games are confirmed and captured inside the Bee77777 platform.</p>
+    <p style="font-size:12px;color:var(--hint);margin:2px 2px 0;line-height:1.5">No game images on this page yet: the top 3 games are confirmed, but no verified in-game screenshots exist yet, and no AI image is used to stand in for a real screenshot. Real screenshots are added once captured inside the Bee77777 platform.</p>
   </section>
-
+  <!-- NEW-USER JOURNEY (static view; live progress lives in the bot) -->
+  <section class="journey" id="journey" aria-labelledby="journeyTitle">
+    <h2 id="journeyTitle">🎯 Newbie missions</h2>
+    <p class="j-sub">7 days · 5 chapters · 16 tasks — up to 250 points and 4 codes (2 standard + 2 premium)</p>
+    <p class="j-sub">This page is static and does not show your live progress: your progress, points and codes live in the Bot. Open the mission center in the Bot to see them and claim.</p>
+    <div class="j-cta"><a class="btn btn-primary" data-tg href="https://t.me/Bee77777KenyaBot?start=journey">🎯 Open the mission center in the Bot</a></div>
+    <div class="j-cta"><a class="btn btn-secondary" data-tg href="https://t.me/Bee77777KenyaBot?start=miniapp_visited">I've looked around — claim +5</a></div>
+    <h3>Ch. 1 · Start: meet the product · Subtotal: 65 pts</h3>
+    <ul>
+      <li>⬜ Join the official channel <span class="pts">+5</span></li>
+      <li>⬜ Add the bot and finish registration <span class="pts">+50</span><sup>1</sup></li>
+      <li>⬜ Open the Mini App and look around <span class="pts">+5</span></li>
+      <li>⬜ Read the rewards rules page <span class="pts">+5</span></li>
+    </ul>
+    <p class="j-note">Subtotal: 65 pts · 🎁 Ch. 1 chest: 1 standard code</p>
+    <h3>Ch. 2 · Trial: play free · Subtotal: 35 pts</h3>
+    <p class="j-note">Tap a game to try it. Opening it from here counts as your trial until the site is connected.</p>
+    <ul>
+      <li>⬜ Try <a data-tg href="https://t.me/Bee77777KenyaBot?start=play_fg2">Fortune Gems 2</a> <span class="pts">+10</span></li>
+      <li>⬜ Try 2 more hot games: <a data-tg href="https://t.me/Bee77777KenyaBot?start=play_jetx">JetX</a> · <a data-tg href="https://t.me/Bee77777KenyaBot?start=play_garuda1000">Fortune Garuda 1000</a> <span class="pts">+20</span> <span class="j-note">(+10 per game)</span></li>
+      <li>⬜ Join one channel interaction <span class="pts">+5</span></li>
+    </ul>
+    <p class="j-note">Subtotal: 35 pts</p>
+    <h3>Ch. 3 · Habit: come back daily · Subtotal: 35 pts</h3>
+    <ul>
+      <li>⬜ Check in 3 days in a row <span class="pts">+20</span><sup>2</sup></li>
+      <li>⬜ Watch a live night <span class="pts">+10</span></li>
+      <li>⬜ Complete your first points redemption <span class="pts">1 standard code</span></li>
+      <li>⏳ Link the customer-service entry — ⏳ This market's customer-service entry is still pending confirmation.</li>
+    </ul>
+    <p class="j-note">Subtotal: 35 pts</p>
+    <h3>Ch. 4 · First deposit: the final chapter · Subtotal: 80 pts</h3>
+    <ul>
+      <li>⬜ Make your first deposit (lowest tier) — 100 KES <span class="pts">1 premium code + 50 points</span></li>
+      <li>⬜ Play 1 game within 24h after deposit <span class="pts">+20</span></li>
+      <li>⬜ Learn the VIP system <span class="pts">+10</span></li>
+    </ul>
+    <p class="j-note">Subtotal: 80 pts</p>
+    <p class="j-note">⏳ Deposit missions wait for the deposit signal: the Bot cannot verify deposits yet.</p>
+    <h3>Ch. 5 · Hive resident · Subtotal: 35 pts</h3>
+    <ul>
+      <li>⬜ Invite 1 friend to finish Ch. 1 <span class="pts">+20</span></li>
+      <li>⬜ Appear once on the weekly leaderboard <span class="pts">+15</span><sup>3</sup></li>
+    </ul>
+    <p class="j-note">Subtotal: 35 pts · 🎁 Graduation gift: 1 premium code</p>
+    <p class="j-foot"><sup>1</sup> Task 1-2 pays +50 as the add-the-bot bonus: it is never paid twice.<br><sup>2</sup> Task 3-1 pays no extra points: its +20 are the daily check-in points (5+5+10).<br><sup>3</sup> Task 5-2 is worth +15 per the simulator, pending confirmation.<br>Codes are issued only inside the Bot. If no codes are in stock, your code stays pending and is issued as soon as there are codes.<br>Gross total: 250 points. After the Ch. 3 redemption (−50 points), net: 200 points.</p>
+    <p class="j-foot"><strong>18+ only. Play responsibly.</strong></p>
+  </section>
   <!-- HOW IT WORKS -->
   <section aria-labelledby="stepsTitle">
     <div class="sec-head">
@@ -296,103 +356,23 @@
         <div class="step-num">2</div>
         <div>
           <h3>Join the official channel</h3>
-          <p>The Kenya channel will publish official news and activities. The Bot checks your channel subscription during registration — but the channel is <b>not created yet</b>, so registration completes unverified for now and the check starts working once the channel exists and the Bot is made its admin. Kenya has no WhatsApp channel yet either.</p>
+          <p>Official news and activities are published in @Bee77777Kenya. The Bot checks your channel subscription during registration — the Bot is a channel admin. Kenya has no WhatsApp channel.</p>
         </div>
       </div>
       <div class="step">
         <div class="step-num">3</div>
         <div>
           <h3>Play and come back anytime</h3>
-          <p>Enter the game from here or from the Bot: it stays in your Telegram chat list as a permanent second way in. Every day at 20:00 (Nairobi time, proposed) the Bot sends the day's activity.</p>
+          <p>Enter the game from here or from the Bot: it stays in your Telegram chat list as a permanent second way in. Every day at 20:00 (Nairobi time) the Bot sends the day's activity.</p>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- TEAM -->
-  <section aria-labelledby="teamTitle">
-    <div class="sec-head">
-      <h2 id="teamTitle">For the team</h2>
-      <span>Setup &amp; attribution</span>
-    </div>
-
-    <div class="panel">
-      <h3>1 · Create the MiniApp in BotFather</h3>
-      <p>This page is <b>Kenya only</b> (one page per country): it is independent of the main site and needs no changes to bee77777.com. Just register it as a Web App of the Kenya Bot and paste its public address. Proposed hosting: GitHub Pages, repository <b>bee77777-kenya-miniapp</b> → <span class="mono-inline">https://ethansen0527.github.io/bee77777-kenya-miniapp/</span> (to be created).</p>
-      <ol>
-        <li>Open <b>@BotFather</b> in Telegram and send <b><span class="mono-inline">/newapp</span></b>.</li>
-        <li>Pick the Bot: <b>@Bee77777KenyaBot</b> (proposed name, to confirm when creating it).</li>
-        <li>Write the title and description BotFather asks for (in English, for Kenya).</li>
-        <li>When it asks for the <b>Web App URL</b>, paste the public address of this page once published.</li>
-        <li>Use <b><span class="mono-inline">play</span></b> as the <b>short name</b>.</li>
-        <li>Confirm. The MiniApp is then available as <b>t.me/Bee77777KenyaBot/play</b> and supports attribution with <b><span class="mono-inline">?startapp=kenya_ads</span></b>.</li>
-      </ol>
-      <div class="copy-row">
-        <div class="copy-box" id="copyShortName">play</div>
-        <button class="copy-btn" type="button" data-copy-target="copyShortName">Copy</button>
-      </div>
-      <div class="copy-row">
-        <div class="copy-box" id="copyAdLink">https://t.me/Bee77777KenyaBot/play?startapp=kenya_ads</div>
-        <button class="copy-btn" type="button" data-copy-target="copyAdLink">Copy link</button>
-      </div>
-      <p style="margin-top:10px">The link must always carry <span class="mono-inline">/play</span>: without the short name it opens the older main app, not this MiniApp. Variants per channel: change only the code — <span class="mono-inline">https://t.me/Bee77777KenyaBot/play?startapp=kenya_ads_tg</span> for Telegram ads, <span class="mono-inline">https://t.me/Bee77777KenyaBot/play?startapp=kenya_ads_fb</span> for Facebook. Code rules: letters, numbers, <span class="mono-inline">_</span> and <span class="mono-inline">-</span>, max 512 characters in <span class="mono-inline">startapp</span>.</p>
-    </div>
-
-    <div class="panel">
-      <h3>2 · How attribution is read on this page</h3>
-      <p>On open, the page reads the code in this order: <b>Telegram.WebApp.initDataUnsafe.start_param</b> → the <b>tgWebAppStartParam</b> parameter in the URL (query and hash, including inside <b>tgWebAppData</b>). The code is validated (letters, numbers, <span class="mono-inline">_</span>, <span class="mono-inline">-</span> only; max 512) and, if invalid or missing, it shows “no code”. The “Follow the Bot” button reuses that same code in <span class="mono-inline">?start=&lt;code&gt;</span> when it is 64 characters or shorter; for a longer code the button uses the short code <span class="mono-inline">bot</span>, because <span class="mono-inline">?start=</span> accepts at most 64 characters.</p>
-      <p><b>Data kept separate per country:</b> this page stores nothing. Kenya's data lives in the Kenya Bot (its own user database) and in the Kenya shared sheet; it is not mixed with Peru, West Africa or Chile, which have their own Bot, sheet and page.</p>
-    </div>
-
-    <div class="panel">
-      <h3>3 · Events the backend should log</h3>
-      <table>
-        <thead>
-          <tr><th>Event</th><th>When</th><th>Fields</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><code>miniapp_open</code></td>
-            <td>Every MiniApp open</td>
-            <td>tg_user_id, tg_username, start_param, open_time</td>
-          </tr>
-          <tr>
-            <td><code>register</code></td>
-            <td>Registration completed on the platform</td>
-            <td>The above + game_user_id, register_time</td>
-          </tr>
-          <tr>
-            <td><code>first_deposit</code></td>
-            <td>User's first deposit</td>
-            <td>The above + amount, currency (KES), deposit_time</td>
-          </tr>
-        </tbody>
-      </table>
-      <p style="margin-top:10px">The Telegram identity (<span class="mono-inline">initData</span>) must be validated in the backend with the HMAC-SHA-256 hash before trusting the user. Never put the Bot token in this page's code.</p>
-    </div>
-
-    <div class="panel">
-      <h3>4 · Status of this MiniApp</h3>
-      <ul class="checklist">
-        <li class="done">Kenya's own Web App page, no changes to bee77777.com needed</li>
-        <li class="done">Reads start_param / tgWebAppStartParam and shows it to the visitor</li>
-        <li class="done">“Follow the Bot” button with the same source code</li>
-        <li class="done">Button to the game (bee77777.com); channel button shows “channel not created yet” until the channel exists</li>
-        <li class="done">Game slots are “to be confirmed” placeholders — no game images, no AI images standing in for real screenshots</li>
-        <li>Create the Bot @Bee77777KenyaBot in BotFather and hand over the token via the secure channel (Ethan)</li>
-        <li>Create the repository bee77777-kenya-miniapp and publish the page on GitHub Pages (Ethan)</li>
-        <li>Create the Kenya TG channel (and WhatsApp channel) and make the Bot a channel admin, so subscription can be verified (Ethan)</li>
-        <li>Confirm Kenya's top 3 games, bonus codes, KES tiers and customer-service entry (operations lead KOKO)</li>
-        <li>Verify the top games on their in-game info pages and capture real screenshots inside Bee77777</li>
-        <li>Backend logging of miniapp_open / register / first_deposit (site team)</li>
-      </ul>
     </div>
   </section>
 
   <footer>
     <div class="age">18+</div>
     <p><strong>18+ only.</strong></p>
-    <p>Play responsibly. Bee77777 Kenya · Official bot @Bee77777KenyaBot (proposed) · Channel to be created · Daily activities at 20:00 (Nairobi time, proposed).</p>
+    <p>Play responsibly. Bee77777 Kenya · Official bot @Bee77777KenyaBot · Channel @Bee77777Kenya · Daily activities at 20:00 (Nairobi time).</p>
   </footer>
 </div>
 
@@ -516,12 +496,26 @@
   document.getElementById('followBotBtn').addEventListener('click', function(){
     openTelegram('https://t.me/Bee77777KenyaBot?start=' + encodeURIComponent(botCode));
   });
-  // Channel not created yet: the button only shows a notice, it links nowhere.
   document.getElementById('channelBtn').addEventListener('click', function(){
-    showToast('The Kenya channel is not created yet — stay tuned.');
+    openTelegram('https://t.me/Bee77777Kenya');
   });
 
   /* ---------- Copy buttons ---------- */
+
+  /* ---------- New-user journey links (static page: taps go to the bot) ---------- */
+  var _tgLinks = document.querySelectorAll('[data-tg]');
+  for (var _i = 0; _i < _tgLinks.length; _i++) {
+    (function(el){
+      el.addEventListener('click', function(ev){ ev.preventDefault(); openTelegram(el.getAttribute('href')); });
+    })(_tgLinks[_i]);
+  }
+  var _extLinks = document.querySelectorAll('[data-ext]');
+  for (var _j = 0; _j < _extLinks.length; _j++) {
+    (function(el){
+      el.addEventListener('click', function(ev){ ev.preventDefault(); openExternal(el.getAttribute('href')); });
+    })(_extLinks[_j]);
+  }
+
   var toast = document.getElementById('toast');
   var toastTimer = null;
   function showToast(msg){
